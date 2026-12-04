@@ -2,5 +2,5 @@ url: https://github.com/shuind/dsh-codex-harness
 name: shuind/dsh-codex-harness
 category: model
 description:
-  en: 'Provides a Codex preset for DSH with Codex-style system instructions and tool contracts, image input, optional reasoning effort, Fast priority-tier requests, OpenAI Responses web search and remote compaction, and Web context-capacity settings; it is intended as a harness adapter for tokens originating from Codex and remains compatible with the DSH ecosystem.'
-  zh: '在 DSH 中提供 Codex preset：引入 Codex 风格的系统提示词与工具契约，支持图片输入、可选思考强度、Fast 优先级请求、OpenAI Responses 网页搜索与远程压缩，以及在 Web 设置上下文容量；旨在给来源于Codex的token提供适配harness，并兼容享受DSH生态。'
+  en: 'Save tokens via deferred tools and hybrid batching, customize tools and prompts per preset (Codex hybrid preset included), and use quick context/Fast/compact controls; pair with Codex Connect to share subscription search, image generation, and subagents across all models; supports API Pro mode with official OpenAI keys.'
+  zh: '省 token（工具延迟加载 + 混合批量读写），含 Codex 混合预设，任意预设可改工具和提示词；支持快捷调上下文 / Fast / 压缩；搭配 Codex Connect 可把订阅搜索、生图和子代理分享给所有模型用；支持官 key 开 Pro mode。'
